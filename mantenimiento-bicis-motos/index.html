@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aprende a hacer mantenimiento de bicicleta y moto en casa: paso a paso, herramientas necesarias, frecuencia y checklist interactivo. Ahorra en el taller." />
+  <title>TALLER EN CASA · Mantenimiento de Bicicleta y Moto paso a paso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announce">🔧 AHORRA S/ 80 – S/ 200 por mantenimiento &nbsp;·&nbsp; Sin experiencia previa &nbsp;·&nbsp; Solo necesitas las herramientas correctas</div>
+
+  <header class="header" id="inicio">
+    <nav class="nav container">
+      <a href="#inicio" class="logo"><span class="logo-mark">🔧</span> TALLER<span>EN CASA</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#guia">Guía paso a paso</a></li>
+        <li><a href="#herramientas">Herramientas</a></li>
+        <li><a href="#frecuencia">Frecuencia</a></li>
+        <li><a href="#calculadora">Calculadora</a></li>
+        <li><a href="#faq">Seguridad y dudas</a></li>
+      </ul>
+      <a href="#curso" class="btn btn-primary btn-sm">Quiero aprender →</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="badge">🚲 + 🏍️ Bicicleta y Moto · Nivel principiante</span>
+          <h1>Hazle mantenimiento a tu <em>bici y tu moto</em> sin ir al taller.</h1>
+          <p>Guía completa, paso a paso y con las herramientas exactas que necesitas. Marca cada paso terminado, arma tu kit básico y mantén tu vehículo como nuevo — y más seguro.</p>
+
+          <!-- Selector de vehículo -->
+          <div class="vehicle-switch" role="tablist" aria-label="Elige tu vehículo">
+            <button class="v-btn active" data-vehicle="bici" role="tab">🚲 &nbsp;Bicicleta</button>
+            <button class="v-btn" data-vehicle="moto" role="tab">🏍️ &nbsp;Motocicleta</button>
+          </div>
+
+          <div class="hero-meta" id="heroMeta"></div>
+
+          <div class="hero-cta">
+            <a href="#guia" class="btn btn-primary">Empezar el paso a paso →</a>
+            <a href="#herramientas" class="btn btn-ghost">Ver herramientas 🧰</a>
+          </div>
+          <div class="hero-proof"><span class="stars">★★★★★</span> <strong>4.9/5</strong> · +6,400 personas ya hacen su propio mantenimiento</div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-img main-img"><span class="img-fallback" id="heroImgEmoji">🚲</span><img id="heroImg" src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=1100&q=80" alt="Bicicleta lista para mantenimiento" onerror="this.style.display='none'" /></div>
+          <div class="hero-img small-img"><span class="img-fallback" id="heroImg2Emoji">🚲</span><img id="heroImg2" src="https://images.unsplash.com/photo-1471506480208-91b3a4cc78be?auto=format&fit=crop&w=800&q=80" alt="Bicicleta en el taller" onerror="this.style.display='none'" /></div>
+          <div class="vehicle-chip" id="vehicleChip">🚲 Viendo: <strong>Bicicleta</strong> · toca una foto ↓ para cambiar</div>
+          <div class="float-card fc1"><span id="fc1Icon">⏱️</span><div><strong id="fc1Title">45–60 min</strong><small id="fc1Sub">mantenimiento completo</small></div></div>
+          <div class="float-card fc2"><span>💰</span><div><strong id="fc2Title">Ahorras S/ 80+</strong><small>vs. llevarlo al taller</small></div></div>
+          <div class="hero-thumbs">
+            <button type="button" class="thumb active" data-vehicle-thumb="bici" aria-label="Ver guía de bicicleta">
+              <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=600&q=80" alt="Bicicleta" onerror="this.style.display='none'" />
+              <span class="thumb-label">🚲 Bicicleta</span><span class="thumb-state">✓ Viendo</span>
+            </button>
+            <button type="button" class="thumb" data-vehicle-thumb="moto" aria-label="Ver guía de motocicleta">
+              <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=600&q=80" alt="Motocicleta" onerror="this.style.display='none'" />
+              <span class="thumb-label">🏍️ Motocicleta</span><span class="thumb-state">✓ Viendo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="stats container reveal">
+        <div><strong><span data-count="8">0</span></strong><small id="statStepsLabel">pasos guiados · bici</small></div>
+        <div><strong><span data-count="14">0</span>+</strong><small>herramientas esenciales</small></div>
+        <div><strong><span data-count="2">0</span> años</strong><small>de vida útil extra</small></div>
+        <div><strong><span data-count="100">0</span>%</strong><small>hecho por ti, en casa</small></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+    <!-- GUÍA PASO A PASO -->
+    <section id="guia" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" id="guideEyebrow">🚲 Guía · Bicicleta</span>
+        <h2 id="guideTitle">Mantenimiento de bicicleta,<br />paso a paso</h2>
+        <p id="guideDesc">Sigue el orden. Marca cada paso cuando lo termines y mira tu progreso. Puedes empezar por arriba cada mes.</p>
+      </div>
+
+      <div class="guide-banner reveal">
+        <span class="img-fallback" id="guideImgEmoji">🚲</span>
+        <img id="guideImg" src="https://images.unsplash.com/photo-1471506480208-91b3a4cc78be?auto=format&fit=crop&w=1400&q=80" alt="Foto de la guía según el vehículo elegido" onerror="this.style.display='none'" />
+        <span class="guide-banner-label" id="guideImgLabel">🚲 Guía visual · Bicicleta</span>
+      </div>
+
+      <div class="progress-box reveal">
+        <div class="progress-top"><span>🏁 Tu progreso</span><strong id="progressText">0 / 8 pasos</strong></div>
+        <div class="progress-bar"><div id="progressFill"></div></div>
+        <p id="progressMsg">¡A calentar las manos! 🔧</p>
+      </div>
+
+      <div class="steps-grid" id="stepsGrid"></div>
+    </section>
+
+    <!-- HERRAMIENTAS -->
+    <section id="herramientas" class="section section-dark">
+      <div class="container">
+        <div class="section-head light reveal">
+          <span class="eyebrow light">🧰 Kit de herramientas</span>
+          <h2 id="toolsTitle">Lo que necesitas<br />para tu bicicleta</h2>
+          <p>Marca las que ya tienes. Al completar el kit esencial, podrás hacer el 90% del mantenimiento en casa.</p>
+        </div>
+
+        <div class="kit-box reveal">
+          <div><strong>Tu kit <span id="kitVehicleLabel">de bicicleta</span></strong><small>herramientas esenciales marcadas</small></div>
+          <div class="kit-bar"><div id="kitFill"></div></div>
+          <strong class="kit-pct" id="kitPct">0%</strong>
+        </div>
+
+        <div class="tools-grid" id="toolsGrid"></div>
+        <p class="tools-note reveal">💡 <strong>Consejo de taller:</strong> no compres todo el primer día. Empieza por el kit <strong>ESENCIAL</strong> y agrega las herramientas avanzadas cuando las necesites. Precios referenciales en soles (Perú).</p>
+      </div>
+    </section>
+
+    <!-- FRECUENCIA -->
+    <section id="frecuencia" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow" id="freqEyebrow">📅 Calendario · Bicicleta</span>
+        <h2 id="freqTitle">¿Cada cuánto<br />hacer mantenimiento?</h2>
+        <p id="freqDesc">La regla de oro: poco y seguido vale más que mucho y tarde.</p>
+      </div>
+      <div class="freq-grid" id="freqGrid"></div>
+    </section>
+
+    <!-- CALCULADORA -->
+    <section id="calculadora" class="section section-alt">
+      <div class="container calc-grid">
+        <div class="reveal">
+          <span class="eyebrow">🧮 Calculadora rápida</span>
+          <h2 class="left-title">¿Ya toca<br />llevarlo al “taller” (tu casa)?</h2>
+          <p class="muted">Ingresa cuándo fue el último mantenimiento y cuánto lo usas. Te decimos si estás al día o si toca este fin de semana.</p>
+          <ul class="calc-rules">
+            <li>🚲 <strong>Bici:</strong> servicio completo cada 2–3 meses o 500 km.</li>
+            <li>🏍️ <strong>Moto:</strong> aceite cada 2,000–3,000 km o 3 meses.</li>
+            <li>⚠️ Si frenos o cadena fallan, no esperes: revísalos hoy.</li>
+          </ul>
+        </div>
+        <form class="calc-card reveal" id="calcForm">
+          <label>Vehículo
+            <select id="cVehicle"><option value="bici">🚲 Bicicleta</option><option value="moto">🏍️ Motocicleta</option></select>
+          </label>
+          <label>¿Hace cuánto fue el último mantenimiento?
+            <select id="cWhen"><option value="15">Hace 2 semanas</option><option value="30">Hace 1 mes</option><option value="60">Hace 2 meses</option><option value="90" selected>Hace 3 meses</option><option value="180">Hace 6 meses</option><option value="365">Hace más de 1 año</option><option value="999">Nunca / no sé</option></select>
+          </label>
+          <label>Uso mensual aproximado
+            <select id="cUse"><option value="50">Poco · &lt;100 km/mes</option><option value="300" selected>Normal · 100–500 km/mes</option><option value="800">Intenso · +500 km/mes</option></select>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full">Calcular mi estado →</button>
+          <div class="calc-result" id="calcResult"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- SEGURIDAD + FAQ -->
+    <section id="faq" class="section container">
+      <div class="faq-grid">
+        <div class="reveal">
+          <div class="safety-card">
+            <h3>⚠️ Seguridad primero</h3>
+            <ul>
+              <li>🔌 <strong>Moto:</strong> trabaja con el motor frío y la batería desconectada si tocas cables.</li>
+              <li>🛑 <strong>Frenos:</strong> nunca pruebes en bajada. Tu primera prueba, a paso lento y en recta.</li>
+              <li>🧤 Usa guantes y lentes: limpiadores y desengrasantes irritan la piel.</li>
+              <li>♻️ El aceite usado <strong>no va al desagüe</strong>: entrégalo en un punto de reciclaje.</li>
+              <li>📖 Si algo no cierra bien, para. Mejor consultar que forzar una pieza.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2 class="left-title">Dudas típicas<br />de taller</h2>
+          <div class="accordion" id="accordion"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA CURSO -->
+    <section id="curso" class="section section-alt">
+      <div class="container cta-grid">
+        <form class="order-form reveal" id="courseForm" novalidate>
+          <h3>🎓 Curso práctico “Taller en Casa”</h3>
+          <p>2 sesiones en vivo por videollamada (o presencial en Arequipa). Saldrás haciendo el mantenimiento completo de tu bici y tu moto, con checklist descargable.</p>
+          <label>Tu nombre<input type="text" id="fName" placeholder="Ej. Carlos Mendoza" required /></label>
+          <label>Celular / WhatsApp<input type="tel" id="fPhone" placeholder="Ej. 987 654 321" required /></label>
+          <label>¿Qué quieres aprender?
+            <select id="fTopic"><option>🚲 Solo bicicleta</option><option>🏍️ Solo moto</option><option selected>🚲🏍️ Ambas (recomendado)</option></select>
+          </label>
+          <p class="form-error" id="formError"></p>
+          <p class="form-ok" id="formOk"></p>
+          <button type="submit" class="btn btn-primary btn-full">Reservar mi cupo →</button>
+          <small class="form-note">🔒 Solo te contactaremos para coordinar horario. Sin spam.</small>
+        </form>
+        <div class="cta-copy reveal">
+          <h2>Este fin de semana,<br />tu bici (y tu moto)<br /><em>quedan como nuevas.</em></h2>
+          <ul class="cta-list">
+            <li>✅ Paso a paso guiado, sin saltarte nada</li>
+            <li>✅ Lista exacta de herramientas con precios en S/</li>
+            <li>✅ Checklist imprimible para cada servicio</li>
+            <li>✅ Ahorro real: S/ 80–200 por cada mantenimiento evitado</li>
+          </ul>
+          <div class="hero-cta">
+            <a href="#guia" class="btn btn-ghost">Repasar la guía ↑</a>
+            <a href="https://wa.me/51987654321?text=Hola%2C%20quiero%20aprender%20mantenimiento%20de%20bici%20y%20moto" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Preguntar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a href="#inicio" class="logo footer-logo"><span class="logo-mark">🔧</span> TALLER<span>EN CASA</span></a><p>Guías claras, paso a paso, para mantener tu bicicleta y tu moto seguras y funcionando — sin depender del taller.</p></div>
+      <div><h4>Guías</h4><a href="#guia">Paso a paso</a><a href="#herramientas">Herramientas</a><a href="#frecuencia">Frecuencia</a><a href="#calculadora">Calculadora</a></div>
+      <div><h4>Temas clave</h4><p>🛞 Llantas y presión<br />⛓️ Cadena y lubricación<br />🛑 Frenos · 🛢️ Aceite (moto)<br />🔋 Batería y bujía (moto)</p></div>
+      <div><h4>Contacto</h4><p>📍 Arequipa, Perú (clases virtuales a todo el país)<br />📞 +51 987 654 321<br />✉️ hola@tallerencasa.pe</p></div>
+    </div>
+    <div class="footer-bottom container"><span>© 2026 TALLER EN CASA. Página educativa de demostración.</span><span>Hecho para rodar seguro 🚲🏍️</span></div>
+  </footer>
+
+  <div class="modal" id="successModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-icon">🎉</div><h3 id="modalTitle">¡Listo!</h3><p id="modalText"></p>
+      <button class="btn btn-primary" id="closeModal">¡A trabajar! 🔧</button>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <button class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp">💬</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

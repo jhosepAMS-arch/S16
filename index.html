@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ANDINA — Yogur peruano artesanal hecho en Chivay, Arequipa. Lúcuma, maracuyá, camu camu, mango y aguaymanto. Natural, cremoso y sin conservantes." />
+  <title>ANDINA · Yogur Peruano Artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announce">🇵🇪 Envío gratis en Chivay y Arequipa en pedidos desde S/ 35 · Hecho hoy, entregado mañana</div>
+
+  <header class="header" id="inicio">
+    <nav class="nav container">
+      <a href="#inicio" class="logo"><span class="logo-mark">A</span> ANDINA<span class="logo-sub">yogur · PERÚ</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sabores">Sabores</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#proceso">Nosotros</a></li>
+        <li><a href="#planes">Planes</a></li>
+        <li><a href="#opiniones">Opiniones</a></li>
+        <li><a href="#faq">Preguntas</a></li>
+      </ul>
+      <button class="cart-btn" id="cartBtn" aria-label="Ver carrito">🛒 <span class="cart-count" id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-pattern"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="badge">🌿 Artesanal · 100% Peruano · Sin conservantes</span>
+          <h1>El sabor del Perú, <em>en cada cucharada.</em></h1>
+          <p>Yogur cremoso hecho a mano en <strong>Chivay, Arequipa</strong>, con leche fresca de vaca andina y frutas peruanas: lúcuma, maracuyá, mango Kent, camu camu y aguaymanto.</p>
+          <div class="hero-cta">
+            <a href="#sabores" class="btn btn-primary">Ver sabores →</a>
+            <a href="#planes" class="btn btn-outline">Suscribirme y ahorrar 20%</a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatars"><span>JD</span><span>MR</span><span>CP</span><span>LV</span></div>
+            <p><strong>★ 4.9/5</strong> · +3,200 clientes en Arequipa y Lima</p>
+          </div>
+          <div class="stats">
+            <div><strong><span data-count="12">0</span>k+</strong><small>Vasos servidos</small></div>
+            <div><strong><span data-count="100">0</span>%</strong><small>Natural</small></div>
+            <div><strong><span data-count="24">0</span>h</strong><small>Fresco, cada día</small></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-img main-img">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1100&q=80" alt="Yogur artesanal con frutas" />
+          </div>
+          <div class="hero-img small-img">
+            <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=700&q=80" alt="Vacas andinas en el campo" />
+          </div>
+          <div class="floating-card card1"><span>🥭</span><div><strong>Mango Kent</strong><small>De Piura a tu mesa</small></div></div>
+          <div class="floating-card card2"><span>⭐</span><div><strong>4.9 / 5</strong><small>+850 reseñas</small></div></div>
+          <div class="price-tag">desde <strong>S/ 9.90</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+    <!-- BENEFICIOS -->
+    <section id="beneficios" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Por qué ANDINA</span>
+        <h2>Nutritivo de verdad,<br />no solo de etiqueta</h2>
+        <p>Sin azúcar refinada añadida en exceso, sin conservantes y con cultivos vivos que cuidan tu digestión.</p>
+      </div>
+      <div class="benefits-grid">
+        <article class="benefit reveal"><div class="benefit-icon">🐄</div><h3>Leche andina fresca</h3><p>Compramos leche cada mañana a ganaderos de Chivay y Caylloma, a más de 3,600 m s. n. m.</p></article>
+        <article class="benefit reveal"><div class="benefit-icon">🍓</div><h3>Fruta peruana real</h3><p>Lúcuma de la costa, maracuyá, aguaymanto andino y camu camu amazónico. Nada de esencias.</p></article>
+        <article class="benefit reveal"><div class="benefit-icon">🦠</div><h3>Cultivos vivos</h3><p>Fermentación lenta de 12 horas con probióticos naturales. Bueno para tu intestino.</p></article>
+        <article class="benefit reveal"><div class="benefit-icon">🚫</div><h3>Sin conservantes</h3><p>Solo 4 ingredientes que sí conoces: leche, cultivo, fruta y un toque de miel de abeja.</p></article>
+      </div>
+    </section>
+
+    <!-- SABORES / TIENDA -->
+    <section id="sabores" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nuestros sabores</span>
+          <h2>De norte a sur del Perú,<br />en un solo vaso</h2>
+          <p>Elige tu favorito, agrégalo al carrito y recíbelo mañana a primera hora.</p>
+        </div>
+        <div class="filters reveal" id="filters">
+          <button class="filter active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="frutas">🌴 Frutas peruanas</button>
+          <button class="filter" data-filter="premium">⭐ Premium</button>
+          <button class="filter" data-filter="clasicos">🍦 Clásicos</button>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="section container">
+      <div class="process-grid">
+        <div class="process-visual reveal">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1100&q=80" alt="Desayuno saludable con yogur" />
+          <div class="process-badge"><strong>desde 2019</strong><small>Hecho en Chivay 🇵🇪</small></div>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">Nuestro proceso</span>
+          <h2 class="left-title">Del campo andino<br />a tu desayuno</h2>
+          <ol class="steps">
+            <li><span>1</span><div><h3>Ordeño al amanecer</h3><p>Recogemos leche fresca de pequeños ganaderos de Caylloma todas las madrugadas.</p></div></li>
+            <li><span>2</span><div><h3>Fermentación lenta</h3><p>12 horas de fermentación pausada para lograr esa textura cremosa inconfundible.</p></div></li>
+            <li><span>3</span><div><h3>Fruta peruana seleccionada</h3><p>Mezclamos fruta real de productores locales de la costa, sierra y selva del Perú.</p></div></li>
+            <li><span>4</span><div><h3>Envío en frío, en 24 h</h3><p>Empaques térmicos reciclables. De nuestra planta a tu puerta, sin romper la cadena de frío.</p></div></li>
+          </ol>
+          <a href="#sabores" class="btn btn-primary">Probar ahora →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANES -->
+    <section id="planes" class="section section-dark">
+      <div class="container">
+        <div class="section-head light reveal">
+          <span class="eyebrow light">Suscripción semanal</span>
+          <h2>Que nunca falte<br />tu yogur favorito</h2>
+          <p>Recibe cada semana, ahorra 20% y cancela cuando quieras. Sin permanencias.</p>
+        </div>
+        <div class="plans-grid">
+          <article class="plan reveal">
+            <h3>Esencial</h3><p class="plan-desc">Para empezar el hábito</p>
+            <p class="price"><small>S/</small> 79<small>/mes</small></p>
+            <ul><li>✓ 8 vasos de 500 ml al mes</li><li>✓ Sabores clásicos</li><li>✓ Entrega semanal</li><li>✓ Cancela cuando quieras</li></ul>
+            <button class="btn btn-outline-dark plan-btn" data-plan="Plan Esencial — S/ 79/mes">Elegir Esencial</button>
+          </article>
+          <article class="plan popular reveal">
+            <span class="popular-tag">MÁS ELEGIDO · -20%</span>
+            <h3>Familiar</h3><p class="plan-desc">El favorito de la casa</p>
+            <p class="price"><small>S/</small> 149<small>/mes</small></p>
+            <ul><li>✓ 16 vasos de 500 ml al mes</li><li>✓ Todos los sabores, incl. premium</li><li>✓ Entrega 2× por semana</li><li>✓ Envío gratis siempre</li><li>✓ 1 vaso de regalo al mes</li></ul>
+            <button class="btn btn-primary plan-btn" data-plan="Plan Familiar — S/ 149/mes">Elegir Familiar</button>
+          </article>
+          <article class="plan reveal">
+            <h3>Andino Pro</h3><p class="plan-desc">Para deportistas y yogur adictos</p>
+            <p class="price"><small>S/</small> 229<small>/mes</small></p>
+            <ul><li>✓ 24 vasos de 500 ml al mes</li><li>✓ Ediciones limitadas primero</li><li>✓ Asesoría nutricional</li><li>✓ Envío gratis prioritario</li></ul>
+            <button class="btn btn-outline-dark plan-btn" data-plan="Plan Andino Pro — S/ 229/mes">Elegir Pro</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPINIONES -->
+    <section id="opiniones" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Opiniones reales</span>
+        <h2>Lo que dicen<br />nuestros clientes</h2>
+      </div>
+      <div class="testimonial reveal">
+        <blockquote id="testimonialText"></blockquote>
+        <div class="testimonial-author"><span id="testimonialAvatar"></span><div><strong id="testimonialName"></strong><small id="testimonialCity"></small></div><span class="stars">★★★★★</span></div>
+        <div class="dots" id="testimonialDots"></div>
+      </div>
+    </section>
+
+    <!-- FAQ + PEDIDO -->
+    <section id="faq" class="section section-alt">
+      <div class="container faq-grid">
+        <div class="reveal">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2 class="left-title">¿Tienes dudas?</h2>
+          <div class="accordion" id="accordion"></div>
+        </div>
+        <form class="order-form reveal" id="orderForm" novalidate>
+          <h3>🥛 Haz tu primer pedido</h3>
+          <p>Déjanos tus datos y te llamamos en menos de 1 hora (L–S, 8 a. m. – 8 p. m.).</p>
+          <label>Nombre completo<input type="text" id="fName" placeholder="Ej. María Quispe" required /></label>
+          <label>Celular (WhatsApp)<input type="tel" id="fPhone" placeholder="Ej. 987 654 321" required /></label>
+          <label>Ciudad
+            <select id="fCity"><option>Chivay</option><option>Arequipa</option><option>Lima</option><option>Cusco</option><option>Otra</option></select>
+          </label>
+          <label>Sabor favorito
+            <select id="fFlavor"><option>Lúcuma Premium</option><option>Maracuyá</option><option>Mango Kent</option><option>Camu Camu</option><option>Fresa Salvaje</option><option>Aguaymanto Andino</option></select>
+          </label>
+          <p class="form-error" id="formError"></p>
+          <p class="form-ok" id="formOk"></p>
+          <button type="submit" class="btn btn-primary btn-full">Quiero mi yogur →</button>
+          <small class="form-note">🔒 Tus datos solo se usan para coordinar tu pedido. Nada de spam.</small>
+        </form>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final container reveal">
+      <h2>Tu próximo desayuno<br />puede saber a Perú 🇵🇪</h2>
+      <p>Primer pedido con <strong>15% de descuento</strong> usando el cupón <code>PRIMER_YOGUR</code> en el carrito.</p>
+      <div class="hero-cta center"><a href="#sabores" class="btn btn-light">Comprar ahora</a><a href="https://wa.me/51987654321?text=Hola%20ANDINA%2C%20quiero%20pedir%20yogur" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Pedir por WhatsApp</a></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a href="#inicio" class="logo footer-logo"><span class="logo-mark">A</span> ANDINA<span class="logo-sub">yogur · PERÚ</span></a><p>Yogur artesanal peruano, hecho con leche andina y fruta nacional. De Chivay para todo el Perú.</p></div>
+      <div><h4>Tienda</h4><a href="#sabores">Sabores</a><a href="#planes">Suscripciones</a><a href="#beneficios">Beneficios</a></div>
+      <div><h4>Nosotros</h4><a href="#proceso">Nuestro proceso</a><a href="#opiniones">Opiniones</a><a href="#faq">Preguntas frecuentes</a></div>
+      <div><h4>Contacto</h4><p>📍 Calle Principal 123, Chivay<br />📞 +51 987 654 321<br />✉️ hola@andina.pe<br />🕗 L–S · 8 a. m. a 8 p. m.</p></div>
+    </div>
+    <div class="footer-bottom container"><span>© 2026 ANDINA Yogur Peruano. Hecho con ❤️ en Arequipa.</span><span>RUC 20601234567 · Página de demostración</span></div>
+  </footer>
+
+  <!-- CARRITO -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras">
+    <div class="cart-head"><h3>🛒 Tu carrito <span id="cartDrawerCount"></span></h3><button id="closeCart" aria-label="Cerrar carrito">✕</button></div>
+    <div class="cart-items" id="cartItems"><p class="cart-empty">Tu carrito está vacío 🥺<br /><a href="#sabores" id="emptyLink">Ver sabores →</a></p></div>
+    <div class="cart-foot">
+      <div class="coupon"><input type="text" id="couponInput" placeholder="Cupón (PRIMER_YOGUR = -15%)" /><button id="applyCoupon">Aplicar</button></div>
+      <p class="coupon-msg" id="couponMsg"></p>
+      <div class="totals"><p><span>Subtotal</span><strong id="subtotal">S/ 0.00</strong></p><p><span>Envío</span><strong id="shipping">—</strong></p><p><span>Descuento</span><strong id="discount">S/ 0.00</strong></p><p class="grand"><span>Total</span><strong id="total">S/ 0.00</strong></p></div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Finalizar pedido →</button>
+      <small>🚚 Envío gratis desde S/ 35 en Arequipa</small>
+    </div>
+  </aside>
+
+  <div class="modal" id="successModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-icon">🎉</div>
+      <h3 id="modalTitle">¡Pedido confirmado!</h3>
+      <p id="modalText"></p>
+      <button class="btn btn-primary" id="closeModal">¡Gracias!</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <button class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp">💬</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
